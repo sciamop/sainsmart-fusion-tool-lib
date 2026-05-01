@@ -1,6 +1,6 @@
 # SainSmart Genmitsu Tool Library for Fusion 360
 
-***WARNING FIX MADE BY CLAUDE CODE -- YOUR MILEAGE MAY VARY. DOUBLE CHECK ALL SETTINGS BEFORE USING THESE TOOL SETTINGS***
+## WARNING FIX MADE BY CLAUDE CODE -- YOUR MILEAGE MAY VARY. DOUBLE CHECK ALL SETTINGS BEFORE USING THESE TOOL SETTINGS
 
 Fixed Fusion 360 tool library files for the **SainSmart Genmitsu 3018** CNC router, in both imperial (inches) and metric (mm).
 
